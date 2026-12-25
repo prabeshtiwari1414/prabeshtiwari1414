@@ -52,7 +52,7 @@
 
 ### 🛠️ Languages & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=laravel,html,css,bootstrap,js,jquery,c,cs,cpp,java,dotnet,php,git,github,linux,mysql,discord,materialui,ps,vscode,unity,blender,react)]()
+[![My Skills](https://skillicons.dev/icons?i=laravel,html,css,bootstrap,js,jquery,c,cs,cpp,java,dotnet,php,git,github,linux,mysql,materialui,ps,vscode,unity,blender,react,python)]()
 
 ---
 
